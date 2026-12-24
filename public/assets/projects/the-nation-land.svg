@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#141418" />
+  <g opacity="0.16" stroke="#F59E0B" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800" />
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450" />
+  </g>
+  <rect x="230" y="170" width="76" height="170" rx="6" fill="#202026" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="330" y="110" width="110" height="230" rx="6" fill="#26262E" stroke="#FBBF24" stroke-opacity="0.6" stroke-width="2" />
+  <rect x="464" y="150" width="96" height="190" rx="6" fill="#202026" stroke="#FB923C" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="355" y="140" width="20" height="20" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="395" y="140" width="20" height="20" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="355" y="180" width="20" height="20" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <rect x="395" y="180" width="20" height="20" rx="3" fill="#F59E0B" fill-opacity="0.45" />
+  <text x="400" y="400" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="14" letter-spacing="0.08em">THE NATION LAND · THUMBNAIL PLACEHOLDER</text>
+</svg>

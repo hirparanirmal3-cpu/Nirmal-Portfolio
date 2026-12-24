@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#141418" />
+  <path d="M120 330C210 330 250 180 390 180C530 180 560 280 680 140" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10" />
+  <circle cx="120" cy="330" r="14" fill="#FB923C" />
+  <circle cx="120" cy="330" r="24" stroke="#FB923C" stroke-opacity="0.35" stroke-width="2" />
+  <circle cx="680" cy="140" r="14" fill="#FBBF24" />
+  <circle cx="680" cy="140" r="24" stroke="#FBBF24" stroke-opacity="0.35" stroke-width="2" />
+  <text x="400" y="400" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="14" letter-spacing="0.08em">PROJECT CURVECALM · THUMBNAIL PLACEHOLDER</text>
+</svg>

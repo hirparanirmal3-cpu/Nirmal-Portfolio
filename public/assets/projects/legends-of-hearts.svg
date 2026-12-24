@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#141418" />
+  <rect x="180" y="290" width="440" height="24" rx="8" fill="#23232A" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="270" y="210" width="52" height="64" rx="10" fill="#F59E0B" fill-opacity="0.3" stroke="#FBBF24" stroke-width="2" />
+  <rect x="478" y="210" width="52" height="64" rx="10" fill="#FB923C" fill-opacity="0.3" stroke="#FB923C" stroke-width="2" />
+  <path d="M400 164L388 152C374 138 352 146 352 164C352 184 400 212 400 212C400 212 448 184 448 164C448 146 426 138 412 152L400 164Z" fill="#F59E0B" fill-opacity="0.45" stroke="#FCD34D" stroke-width="2" />
+  <text x="400" y="400" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="14" letter-spacing="0.08em">LEGENDS OF HEARTS · THUMBNAIL PLACEHOLDER</text>
+</svg>
