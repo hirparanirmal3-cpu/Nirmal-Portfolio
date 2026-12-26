@@ -240,7 +240,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     "role": "Unity Game Developer",
     "company": "Dynotech Games",
-    "period": "May 2025 – Present",
+    "period": "May 2025 – Dec 2026",
     "highlights": [
       "Worked on 15+ Unity game projects across multiple genres.",
       "Developed gameplay mechanics, UI systems and interactive features using Unity and C#.",
